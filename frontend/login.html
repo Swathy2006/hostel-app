@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hostel Auth</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h2 id="formTitle">Login</h2>
+
+      <form id="authForm">
+
+        <div id="nameGroup" class="input-group">
+          <input type="text" id="name" placeholder="Full Name" />
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Email address" required />
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="password" placeholder="Password" required />
+        </div>
+
+        <button type="submit" id="submitBtn">Login</button>
+      </form>
+
+      <p class="toggle-text">
+        <span id="toggleText">Don’t have an account?</span>
+        <span id="toggleBtn">Sign up</span>
+      </p>
+
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+
+</html>
